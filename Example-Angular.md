@@ -16,3 +16,7 @@ Enter to example directory
 
 Open in browser (Chrome is prefered)
 http://localhost:4200
+
+## Add PWA support
+
+`ng add @anular/pwa`
