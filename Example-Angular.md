@@ -21,8 +21,7 @@ http://localhost:4200
 
 `ng add @anular/pwa`
 
-###
-Add new component `spin`
+### Add new component `spin`
 
 `ng generate spin`
 
