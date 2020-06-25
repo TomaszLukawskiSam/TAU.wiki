@@ -7,7 +7,7 @@ https://cli.vuejs.org/guide/installation.html
 
 ### Enter to project folder
 
-`cd examples/vue/todo-list`
+`cd examples/vue/hello-world`
 
 
 ### Install dependencies
