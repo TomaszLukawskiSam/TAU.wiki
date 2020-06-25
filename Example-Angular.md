@@ -19,7 +19,7 @@ http://localhost:4200
 
 ## Add PWA support
 
-`ng add @anular/pwa`
+`ng add @angular/pwa`
 
 ### Add new component `spin`
 
