@@ -17,12 +17,12 @@ Enter to example directory
 Open in browser (Chrome is prefered)
 http://localhost:4200
 
+## Add PWA support
 
-####
+`ng add @anular/pwa`
+
+###
 Add new component `spin`
 
 `ng generate spin`
 
-## Add PWA support
-
-`ng add @anular/pwa`
