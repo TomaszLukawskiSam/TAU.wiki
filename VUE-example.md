@@ -17,3 +17,8 @@ https://cli.vuejs.org/guide/installation.html
 ### Run server for app
 
 `npm run serve`
+
+## Verify
+
+Open in browser (Chrome is prefered) url indicated in console
+eg. http://localhost:8080
