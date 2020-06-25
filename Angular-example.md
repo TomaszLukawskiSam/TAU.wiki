@@ -11,3 +11,8 @@ Enter to example directory
 ## Build and serve example
 
 `ng serve`
+
+## Verify
+
+Open in browser (Chrome is prefered)
+http://localhost:4200
