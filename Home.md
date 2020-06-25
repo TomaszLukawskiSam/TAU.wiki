@@ -3,7 +3,7 @@ Główne założenia:
 
 - jeden element z odpowiednim API, niezależny np. Spin
 
-- przykład implementacji w vanila JS oraz VUE, React
+- przykład implementacji w vanila JS oraz VUE, Angular, React
 
 - przykład PWA na androida
 
