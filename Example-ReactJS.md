@@ -13,4 +13,4 @@ npm start
 
 ### Verify app
 
-`npm start`
+`http://localhost:3000/`
