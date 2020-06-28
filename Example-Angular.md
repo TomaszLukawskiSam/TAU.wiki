@@ -8,6 +8,10 @@ Enter to example directory
 
 `cd examples/angular/hello-world`
 
+### Install dependencies
+
+`npm install`
+
 ## Build and serve example
 
 `ng serve`
