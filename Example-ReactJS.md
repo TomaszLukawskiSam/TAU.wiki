@@ -14,3 +14,8 @@ npm start
 ### Verify app
 
 `http://localhost:3000/`
+
+
+### Build the app
+
+`npm run build`
