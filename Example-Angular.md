@@ -16,6 +16,10 @@ Enter to example directory
 
 `ng serve`
 
+### Build production package on web side
+
+`ng build --baseHref="./"`
+
 ## Verify
 
 Open in browser (Chrome is prefered)
