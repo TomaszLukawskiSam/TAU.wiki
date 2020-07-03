@@ -18,6 +18,10 @@ https://cli.vuejs.org/guide/installation.html
 
 `npm run serve`
 
+### Build dist
+
+`npm run build`
+
 ## Verify
 
 Open in browser (Chrome is prefered) url indicated in console
