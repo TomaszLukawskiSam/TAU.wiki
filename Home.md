@@ -1,3 +1,5 @@
+Please visit gh-pages: https://tomaszlukawskisam.github.io/TAU/
+
 Główne założenia:
 
 
